@@ -1,0 +1,9 @@
+music/
+Build/
+__pycache__/
+*.pyc
+*.log
+*.mp3
+*.ogg
+*.wav
+EMELocal.wad
