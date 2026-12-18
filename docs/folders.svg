@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="288" viewBox="0 0 800 288" role="img" aria-labelledby="title">
+<title id="title">The addons folder contains MilkyPersona.wad and ExtraMusicEverywhere.wad. On Windows, look for SRB2P-main.pk3 one level above addons.</title>
+<rect width="800" height="288" rx="16" fill="#102039"/>
+<g font-family="DejaVu Sans, sans-serif">
+<g fill="#97dfff" font-weight="bold" font-size="15" letter-spacing="1.5"><text x="28" y="33">WINDOWS EXAMPLE</text><text x="28" y="71">LINUX FLATPAK</text></g>
+<g fill="white" font-family="DejaVu Sans Mono, monospace" font-size="18"><text x="251" y="34">C:\Games\SRB2Persona\<tspan fill="#64efff" font-weight="bold">addons</tspan></text><text x="251" y="72">~/.var/app/org.srb2.SRB2Persona/.srb2/<tspan fill="#64efff" font-weight="bold">addons</tspan></text></g>
+<rect x="16" y="96" width="768" height="176" rx="11" fill="#f3f8ff"/>
+<path fill="#e39014" d="M38 117h15l6 6h21v26H38z"/><rect x="38" y="126" width="42" height="23" rx="3" fill="#ffc539"/>
+<g fill="#102039" font-size="22" font-weight="bold"><text x="96" y="142">addons</text></g>
+<path fill="none" stroke="#86a4c3" stroke-width="2.5" d="M59 157v74h33M59 184h33"/>
+<g stroke="#1479d5" stroke-width="2" fill="#d4eaff" stroke-linejoin="round">
+<path d="M104 169h17l8 8v22h-25zM121 169v9h8M110 185h12m-12 6h12"/>
+<path d="M104 216h17l8 8v22h-25zM121 216v9h8M110 232h12m-12 6h12"/>
+</g>
+<g font-size="21" fill="#102039"><text x="146" y="192">MilkyPersona.wad</text><text x="146" y="239">ExtraMusicEverywhere.wad</text></g>
+<path d="M513 169h9v77h-9" fill="none" stroke="#1479d5" stroke-width="3"/>
+<g fill="#0b5da7" font-size="18" font-weight="bold"><text x="550" y="202">Put both files</text><text x="550" y="226">in this folder</text></g>
+</g></svg>
