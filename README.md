@@ -4,7 +4,7 @@ Two add-ons for **SRB2 Persona 1.3.6**. You can use either one or both.
 
 | MilkyPersona | ExtraMusicEverywhere |
 | :---: | :---: |
-| <img src="docs/milky.webp" height="216" alt="Milky in the All-Out Attack prompt"> | <img src="docs/entrance.png" height="216" alt="The Entrance playlist with Tartarus Entrance and Heaven"> |
+| <img src="docs/milky-select.png" height="216" alt="Milky on the character select screen with her stats and Ice mage description"> | <img src="docs/entrance.png" height="216" alt="The Entrance playlist with Tartarus Entrance and Heaven"> |
 | Play as Milky, an Ice mage with Thanatos and a double jump. | Pick separate songs for the Tartarus entrance, battles and more. |
 
 ## Install in 3 steps
