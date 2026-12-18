@@ -37,6 +37,8 @@ The steps above use the game's own music. To add MP3s like *Heaven* in the scree
 <details>
 <summary><strong>Windows — set up Play.cmd</strong></summary>
 
+The launcher has been tested successfully on Windows.
+
 1. Right-click the ZIP and choose **Extract All**. Open the extracted folders until you see `Play.cmd` (Windows may show just **Play**).
 2. Move the **whole folder containing Play.cmd** into the game folder, beside `SRB2P-main.pk3`. Keep all the files together.
 3. Install Python 3.10 or newer if needed. Open **PowerShell**, paste the following line and press **Enter**.
@@ -91,4 +93,4 @@ The steps above use the game's own music. To add MP3s like *Heaven* in the scree
 
 ---
 
-The Windows launcher still needs testing on Windows. This is an unofficial fan project. Thanatos is from Persona 3 by Atlus. All third-party characters and marks belong to their respective owners.
+This is an unofficial fan project. Thanatos is from Persona 3 by Atlus. All third-party characters and marks belong to their respective owners.
