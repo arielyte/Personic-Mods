@@ -7,6 +7,12 @@ Two add-ons for **SRB2 Persona 1.3.6**. You can use either one or both.
 | <img src="docs/milky-select.png" height="216" alt="Milky on the character select screen with her stats and Ice mage description"> | <img src="docs/entrance.png" height="216" alt="The Entrance playlist with Tartarus Entrance and Heaven"> |
 | Play as Milky, an Ice mage with Thanatos and a double jump. | Pick separate songs for the Tartarus entrance, battles and more. |
 
+<p align="center">
+  <img src="docs/MilkyPersona-Showcase.gif" width="576" alt="Milky runs, double jumps, uses Snowpaw Slash and summons Thanatos before the All-Out Attack">
+  <br>
+  <em>MilkyPersona · Animated sprite showcase</em>
+</p>
+
 ## Install in 3 steps
 
 Start with **SRB2 Persona** ([Windows](https://toondo.itch.io/srb2-persona-demo) · [Linux](https://flathub.org/apps/org.srb2.SRB2Persona)). Open the game once, then close it.
